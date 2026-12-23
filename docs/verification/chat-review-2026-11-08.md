@@ -16,7 +16,7 @@ exited. The original completion path left that owned child alive. The focused
 pre-fix regression failed. Completion and interruption now use the same bounded
 request-group cleanup, including KILL after the TERM grace period.
 
-Ten chat tests passed on Dozor (5.200 seconds) and in a private CI-equivalent
+Ten chat tests passed on the monitoring host (5.200 seconds) and in a private CI-equivalent
 container with Bash 5.2.15, tmux 3.3a, Python 3.11.2 and Node 24 (5.012 seconds).
 The tests cover exact response bytes, session continuation, provider/copy errors,
 normal dispatcher popup quit/copy-quit, stubborn descendants and cancellation.

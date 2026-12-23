@@ -71,7 +71,7 @@ installation, tag, release or mirror configuration was changed.
 [Run 20398, job 37862](https://git.subcult.tv/PatrickFanella/tmux-popups/actions/runs/20398/jobs/37862)
 passed on candidate `94294cf89513c4023cc304a36849fc8f801f1995`: 134 tests in
 142.459 seconds, with the optional real-fzf check skipped because fzf is absent
-from that runner. Dozor's full run includes real fzf and passes all 134 tests.
+from that runner. The monitoring host's full run includes real fzf and passes all 134 tests.
 
 PR #54's earlier hosted run had one window-exit wait time out. Its dispatcher and
 mode test match the later successful 133/134-test heads. Eight isolated,

@@ -2,7 +2,7 @@
 
 Result: PASS for the documented manual and customization paths below.
 Code candidate: `0e34c7273cadce29a9e4dbed84e44cf41c2f0eb0`.
-Environment: Dozor, tmux 3.5a, Bash 5.2.37, Python 3.13 and Git 2.47.3.
+Environment: the monitoring host, tmux 3.5a, Bash 5.2.37, Python 3.13 and Git 2.47.3.
 
 A disposable HOME/XDG tree and private tmux socket contained the entire check.
 The canonical manual clone succeeded at main `f60f80de1bbd3d3ba36c508bf70854674d3b1733`.

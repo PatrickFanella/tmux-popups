@@ -1,7 +1,7 @@
 # Project action verification
 
 Candidate implementation: `b55ec3d79caabcd89d67ff69996862fff55ef115`.
-Observed November 8, 2026 UTC on Dozor, Debian 13.
+Observed November 8, 2026 UTC on the monitoring host, Debian 13.
 Real tools: Git 2.47.3 and Bash 5.2.37.
 
 The isolated checks use temporary Git repositories and directories containing

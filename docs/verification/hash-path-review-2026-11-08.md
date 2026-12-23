@@ -15,7 +15,7 @@ option while running a custom adapter. That adapter defaults to popup by path,
 so the supposed window loop still tested popups. The test now writes an explicit
 row mode for each case.
 
-All five quoting tests passed with the corrected modes on Dozor (tmux 3.5a,
+All five quoting tests passed with the corrected modes on the monitoring host (tmux 3.5a,
 Bash 5.2.37; 39.641 seconds) and in the private CI-equivalent container (tmux 3.3a,
 Bash 5.2.15; 30.458 seconds). The new case uses a checkout named
 `plugin # and ## literal`, direct and menu actions, window and popup modes, and

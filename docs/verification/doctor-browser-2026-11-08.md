@@ -1,7 +1,7 @@
 # Doctor input check in a browser terminal
 
 Candidate: `9685cc7486dd8a02f6cd3ddd649d75e6414cb747`.
-Observed November 8, 2026 UTC on Dozor, Debian 13, Bash 5.2, tmux 3.5a.
+Observed November 8, 2026 UTC on the monitoring host, Debian 13, Bash 5.2, tmux 3.5a.
 Terminal: ttyd 1.7.7 / xterm.js in Chromium 157, 139 columns by 46 rows.
 The outer terminal reports `xterm-256color`; the popup reports `tmux-256color`.
 

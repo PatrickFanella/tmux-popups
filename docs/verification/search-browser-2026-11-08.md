@@ -1,7 +1,7 @@
 # Search in a browser terminal
 
 Candidate: `783f6b071787fbbfe7a7ce5fcb3122e8f1fc4516`.
-Observed November 8, 2026 UTC on Dozor, Debian 13, tmux 3.5a.
+Observed November 8, 2026 UTC on the monitoring host, Debian 13, tmux 3.5a.
 Terminal: ttyd 1.7.7 / xterm.js in Chromium 157, 139 columns by 46 rows.
 Picker: the installed fzf reports `0.60 (devel)`.
 

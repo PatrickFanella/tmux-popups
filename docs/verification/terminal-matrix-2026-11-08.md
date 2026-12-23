@@ -8,11 +8,11 @@ phone remain unqualified. See the follow-up paste matrix below.
 
 The final code candidate is `94294cf89513c4023cc304a36849fc8f801f1995`.
 `scripts/check.sh` passed Bash syntax, ShellCheck and all 134 tests in 335.624
-seconds on Dozor. The harness bound remains 360 seconds. Hosted results must
+seconds on the monitoring host. The harness bound remains 360 seconds. Hosted results must
 qualify each PR's current head before merge.
 
 The actual browser terminal used Chromium 157, ttyd 1.7.7, tmux 3.5a and Bash
-5.2.37 on Dozor. Client TERM was `xterm-256color`; application TERM was
+5.2.37 on the monitoring host. Client TERM was `xterm-256color`; application TERM was
 `tmux-256color`. The client resized from 139 columns by 46 rows to 103 by 37 and
 back. Two browser connections supplied two actual attached clients to one private
 session. HOME, XDG paths, working files and the tmux socket belonged to the test.
@@ -99,7 +99,7 @@ or user installation change was made; #25 keeps its separate approval gate.
 [Run 20398, job 37862](https://git.subcult.tv/PatrickFanella/tmux-popups/actions/runs/20398/jobs/37862)
 passed on candidate `94294cf89513c4023cc304a36849fc8f801f1995`: 134 tests in
 142.459 seconds, with the optional real-fzf check skipped because fzf is absent
-from that runner. Dozor's full run includes real fzf and passes all 134 tests.
+from that runner. The monitoring host's full run includes real fzf and passes all 134 tests.
 
 PR #54's earlier hosted run had one window-exit wait time out. Its dispatcher and
 mode test match the later successful 133/134-test heads. Eight isolated,

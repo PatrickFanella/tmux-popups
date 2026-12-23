@@ -3,7 +3,7 @@
 Result: PASS for the controlled terminal cases below. This does not qualify a real Yazi, OpenCode or provider session.
 
 Candidate: `528ae83e0bc18154236636134d82b0b6bb2eb8a1`.
-Environment: Dozor, tmux 3.5a, Bash 5.2.37, Python 3.13, Chromium 157 through ttyd 1.7.7. The browser attached to a private tmux server with an isolated HOME and a foreground Python input fixture. The fixture entry used popup mode and `@tmux-popups-recover-close on-success`.
+Environment: the monitoring host, tmux 3.5a, Bash 5.2.37, Python 3.13, Chromium 157 through ttyd 1.7.7. The browser attached to a private tmux server with an isolated HOME and a foreground Python input fixture. The fixture entry used popup mode and `@tmux-popups-recover-close on-success`.
 
 ## Browser checks
 
@@ -40,6 +40,6 @@ in a private `node:24-bookworm-slim` container with Bash 5.2.15, tmux 3.3a and
 Python 3.11.2. Replacing the intermediate shell resolved that reproducer.
 
 All 14 recovery tests passed on the repaired code in that container (8.863 seconds)
-and on Dozor's tmux 3.5a/Bash 5.2.37 (11.133 seconds). Syntax and the project's
+and on the monitoring host's tmux 3.5a/Bash 5.2.37 (11.133 seconds). Syntax and the project's
 ShellCheck command also passed. This focused check does not substitute for the
 hosted full suite on the new PR head.
